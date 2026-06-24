@@ -21,7 +21,7 @@ export default function History({ dark }) {
   useEffect(() => {
     if (!user) return;
     setLoading(true);
-    axios.get("http://localhost:5000/api/user/history", {
+    axios.get("https://movieapp-y2sq.onrender.com/api/user/history", {
       headers: { Authorization: `Bearer ${user.token}` },
     })
       .then((res) => setHistory(res.data))

@@ -5,7 +5,7 @@ const user = JSON.parse(localStorage.getItem("user"));
 
 export const signup = createAsyncThunk("auth/signup", async (data, thunkAPI) => {
   try {
-    const res = await axios.post("http://localhost:5000/api/auth/signup", data);
+    const res = await axios.post("https://movieapp-y2sq.onrender.com/api/auth/signup", data);
     localStorage.setItem("user", JSON.stringify(res.data));
     return res.data;
   } catch (err) {
@@ -15,7 +15,7 @@ export const signup = createAsyncThunk("auth/signup", async (data, thunkAPI) => 
 
 export const login = createAsyncThunk("auth/login", async (data, thunkAPI) => {
   try {
-    const res = await axios.post("http://localhost:5000/api/auth/login", data);
+    const res = await axios.post("https://movieapp-y2sq.onrender.com/api/auth/login", data);
     localStorage.setItem("user", JSON.stringify(res.data));
     return res.data;
   } catch (err) {

@@ -44,7 +44,7 @@ export default function MovieDetail({ dark }) {
   // Save to watch history
   useEffect(() => {
     if (!detail || !user) return;
-    axios.post("http://localhost:5000/api/user/history",
+    axios.post("https://movieapp-y2sq.onrender.com/api/user/history",
       {
         movieId: String(detail.id),
         title: detail.title || detail.name,

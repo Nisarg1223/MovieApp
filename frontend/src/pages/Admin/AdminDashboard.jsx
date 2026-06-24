@@ -3,7 +3,7 @@ import { useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
-const API = "http://localhost:5000/api";
+const API = "https://movieapp-y2sq.onrender.com/api";
 
 export default function AdminDashboard({ dark }) {
   const { user }  = useSelector((s) => s.auth);

@@ -8,7 +8,7 @@ const getHeaders = () => {
 
 export const getFavorites = createAsyncThunk("favorites/get", async (_, thunkAPI) => {
   try {
-    const res = await axios.get("http://localhost:5000/api/user/favorites", 
+    const res = await axios.get("https://movieapp-y2sq.onrender.com/api/user/favorites", 
       { headers: getHeaders() });
     return res.data;
   } catch (err) {
@@ -18,7 +18,7 @@ export const getFavorites = createAsyncThunk("favorites/get", async (_, thunkAPI
 
 export const addFavorite = createAsyncThunk("favorites/add", async (movie, thunkAPI) => {
   try {
-    const res = await axios.post("http://localhost:5000/api/user/favorites", movie,
+    const res = await axios.post("https://movieapp-y2sq.onrender.com/api/user/favorites", movie,
       { headers: getHeaders() });
     return res.data;
   } catch (err) {
@@ -28,7 +28,7 @@ export const addFavorite = createAsyncThunk("favorites/add", async (movie, thunk
 
 export const removeFavorite = createAsyncThunk("favorites/remove", async (movieId, thunkAPI) => {
   try {
-    const res = await axios.delete(`http://localhost:5000/api/user/favorites/${movieId}`,
+    const res = await axios.delete(`https://movieapp-y2sq.onrender.com/api/user/favorites/${movieId}`,
       { headers: getHeaders() });
     return res.data;
   } catch (err) {
